@@ -2,7 +2,7 @@ const mineflayer = require('mineflayer');
 
 function createBot() {
     const bot = mineflayer.createBot({
-        host: 'gangscraft.aternos.me:11630', // <--- REEMPLAZA ESTO POR LA IP DE TU SERVER
+        host: 'gangscraft.aternos.me', // <--- REEMPLAZA ESTO POR LA IP DE TU SERVER
         port: 11630,                // Puerto predeterminado de Minecraft
         username: 'bullin 47',    // Nombre genérico del bot/NPC dentro del juego
         version: false              // Autodetecta la versión exacta del servidor (1.8 a 1.21+)
